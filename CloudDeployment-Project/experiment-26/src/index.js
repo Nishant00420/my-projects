@@ -1,3 +1,4 @@
+// CI trigger 2: harmless comment to re-run workflow
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
