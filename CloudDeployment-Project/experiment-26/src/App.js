@@ -1,3 +1,4 @@
+// CI trigger: minor comment update to kick off GitHub Actions
 import logo from './logo.svg';
 import './App.css';
 
